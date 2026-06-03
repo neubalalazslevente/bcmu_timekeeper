@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  },
+  "name": "bcmu-timekeeper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
